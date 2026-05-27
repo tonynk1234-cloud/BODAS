@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boda de César & Paola</title>
+    <meta name="description" content="Acompáñanos a celebrar nuestra boda. César y Paola.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header / Nav -->
+    <nav class="navbar" id="navbar">
+        <div class="logo">C & P</div>
+        <ul class="nav-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#historia">Nuestra Historia</a></li>
+            <li><a href="#detalles">Detalles</a></li>
+            <li><a href="#asistencia" class="btn-nav">Asistencia</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h4 class="fade-in-up delay-1">Nos Casamos</h4>
+            <h1 class="fade-in-up delay-2">César <span>&</span> Paola</h1>
+            <p class="fade-in-up delay-3">15 . 08 . 2027 • Peru</p>
+            <div class="countdown fade-in-up delay-4" id="countdown">
+                <div class="time-box">
+                    <span id="days">00</span>
+                    <p>Días</p>
+                </div>
+                <div class="time-box">
+                    <span id="hours">00</span>
+                    <p>Horas</p>
+                </div>
+                <div class="time-box">
+                    <span id="minutes">00</span>
+                    <p>Minutos</p>
+                </div>
+                <div class="time-box">
+                    <span id="seconds">00</span>
+                    <p>Segundos</p>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <a href="#historia"><span></span></a>
+        </div>
+    </header>
+
+    <!-- Nuestra Historia -->
+    <section class="section historia" id="historia">
+        <div class="container">
+            <div class="historia-grid">
+                <div class="historia-text animate-on-scroll">
+                    <h2>Nuestra Historia</h2>
+                    <p>Hace algunos años nuestros caminos se cruzaron de manera inesperada. Lo que comenzó como una hermosa amistad, pronto se transformó en el amor de nuestras vidas.</p>
+                    <p>Hoy estamos listos para dar el siguiente paso y nos llenaría de inmensa alegría poder compartir este momento tan especial rodeados de las personas que más queremos.</p>
+                    <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=600&auto=format&fit=crop" alt="César y Paola" class="historia-image-mobile">
+                </div>
+                <div class="historia-image animate-on-scroll">
+                    <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?q=80&w=800&auto=format&fit=crop" alt="César y Paola">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Detalles del Evento -->
+    <section class="section detalles" id="detalles">
+        <div class="container text-center animate-on-scroll">
+            <h2>Cuándo & Dónde</h2>
+            <div class="detalles-cards">
+                <div class="card">
+                    <div class="icon">💍</div>
+                    <h3>La Ceremonia</h3>
+                    <p>Sábado, 15 de Agosto de 2027<br>5:00 PM</p>
+                    <p><strong>Parroquia de San Miguel</strong><br>Av. Principal #123, Centro Histórico</p>
+                    <a href="https://maps.google.com/?q=Parroquia+de+San+Miguel,+Centro+Historico" target="_blank" class="btn-outline">Ver Mapa</a>
+                </div>
+                <div class="card">
+                    <div class="icon">🥂</div>
+                    <h3>La Recepción</h3>
+                    <p>Sábado, 15 de Agosto de 2027<br>7:30 PM</p>
+                    <p><strong>Hacienda Los Arcángeles</strong><br>Carretera Sur Km 15</p>
+                    <a href="https://maps.google.com/?q=Hacienda+Los+Arcangeles,+Carretera+Sur" target="_blank" class="btn-outline">Ver Mapa</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulario RSVP -->
+    <section class="section rsvp" id="asistencia">
+        <div class="container">
+            <div class="rsvp-box animate-on-scroll">
+                <h2>Confirmar Asistencia</h2>
+                <p>Por favor confírmanos si podrás acompañarnos antes del 15 de Julio de 2027.</p>
+                
+                <form id="rsvp-form" action="https://script.google.com/macros/s/AKfycbygbHYaY_jRbvEAVqUPqjc5y7A8tanmZ7lgRCnLp2Ksf80SFr0_pyN_6UlHKptvcT4sbg/exec" method="POST">
+                    <!-- Nota: Para integración real usar Formspree o un Web App de Google Apps Script con el endpoint aquí -->
+                    <div class="form-group">
+                        <label for="name">Nombre Completo</label>
+                        <input type="text" id="name" name="nombre" required placeholder="Ej. Juan Pérez">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="attendance">¿Asistirás?</label>
+                        <select id="attendance" name="asistencia" required>
+                            <option value="">Selecciona una opción</option>
+                            <option value="si">¡Sí, ahí estaré!</option>
+                            <option value="no">Lamentablemente no podré asistir</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="guests">Número de acompañantes</label>
+                        <input type="number" id="guests" name="acompanantes" min="0" max="5" value="0">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="diet">Restricciones alimenticias / Comentarios</label>
+                        <textarea id="diet" name="comentarios" rows="3" placeholder="Alergias, menú vegetariano, etc."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-solid" id="submit-btn">Enviar Confirmación</button>
+                    <p id="form-status" class="form-status"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container text-center">
+            <h2>César & Paola</h2>
+            <p>15 . 08 . 2027</p>
+            <p class="hashtag">#BodaCesarYPaola</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
